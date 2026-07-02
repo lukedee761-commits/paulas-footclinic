@@ -1,0 +1,8 @@
+# DEMO SAFEGUARD: this is an unapproved demo for a real business.
+# Crawling is blocked (and every page carries meta noindex) until Paula
+# approves the site on her own domain. At launch: change to "Allow: /"
+# (i.e. remove the Disallow line) and remove the meta robots tags.
+User-agent: *
+Disallow: /
+
+Sitemap: https://paulas-footclinic.vercel.app/sitemap.xml
